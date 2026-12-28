@@ -1,0 +1,135 @@
+{
+  "base_commit": "b5ad2b8903b2f0e98180e8c679551451981ef91c",
+  "engineering_commit": "4a99b6007442d0f8f0edae51b47644e16fea7db0",
+  "files": {
+    ".claude/settings.json": {
+      "ownership": "template",
+      "sha256": "sha256:39deef98ff5edcf77f1c4fda5838f26e20cd3cca1280e69b9d354d82b7528c25"
+    },
+    ".gitignore": {
+      "ownership": "template",
+      "sha256": "sha256:a4db00eac0392ef1ec390a94dccd6a5be26167998c16a3141a3508ec46ac2eb1"
+    },
+    ".markdownlint.yaml": {
+      "ownership": "template",
+      "sha256": "sha256:f4572c3acc2002020815dd766fa0f7942caab9978f724e9a86fd6cc7a6f583a8"
+    },
+    ".pre-commit-config.yaml": {
+      "ownership": "template",
+      "sha256": "sha256:35327339a4893661ce00f32a8da487c9020ed7ee8de52905c54c5e82fbe32452"
+    },
+    "AGENTS.engineering.md": {
+      "ownership": "template",
+      "sha256": "sha256:dd65125aee3c5eb8fc55499527ef419ac83faa9e6fe5b40ec2a82ff10a89307c"
+    },
+    "AGENTS.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:2f2602c3e8b30253ddc68c1994fcf73bf3ea238c4577e5ab5ff1bf2f2b48107b"
+    },
+    "CLAUDE.md": {
+      "ownership": "template",
+      "sha256": "symlink:AGENTS.md"
+    },
+    "LICENSE": {
+      "ownership": "template",
+      "sha256": "sha256:c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    "README.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:920e707ed08b720721d5e74ef58a96ba515ef7ffd4a1666328b2fd0d9c82ac0d"
+    },
+    "THREAT_MODEL.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:2e87b5d9638f05066aa2c3071480d721c84248ee766b8aa21ad904564fb1f43a"
+    },
+    "bootstrap.sh": {
+      "ownership": "template",
+      "sha256": "sha256:565949d78aa7d704f80efc8615aca857bf0ee701b8980a868c36f544c2b97c7c"
+    },
+    "ci/verify-isolated.sh": {
+      "ownership": "template",
+      "sha256": "sha256:6027cd14ca42e660aaf2e81316b4be535c0bb57531f5d8a8d06042657b6f71e3"
+    },
+    "doc/architecture/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:501c2e5951c4f495a936d19c7fb1d3c93163a8adc003fffcc9d0a0b746ac31ed"
+    },
+    "doc/benchmarks/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:8a800003280765e8a8cf65b5473017b2c0f2e57ab7d8dff1759ef8d647316368"
+    },
+    "doc/considerations/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:d5fb1c0f4b356c9774ef42bb5936bef8221fbfab163ccc6ac5f2cd2316f887c6"
+    },
+    "doc/decisions/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:f61abf747d5ef909bb430834558588dd8ae56a055fa1d667264af2d9afe12b69"
+    },
+    "doc/development/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:82557c544b29aa8e9eab097f09aca378e4640b31849bae48eedd34ff747e8beb"
+    },
+    "doc/goals.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:f353f3679e7362927adf612f336ebafe33f4d6c4f8471b4bb4de11c44ac995bd"
+    },
+    "doc/guidance/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:cd9ebe4f30cc5bdd42efbb9f2bbae151a90cc2388903ef5580ed1799a93a24ee"
+    },
+    "doc/inbox/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:0290e6db6c0dca714abc6723362eedf8189658e63e1311204a41961b0c7bad10"
+    },
+    "doc/index.md": {
+      "ownership": "template",
+      "sha256": "sha256:15fa1389bfa32f0499d3b92cd89ac94cf9a8a88d76b442fe53ebdccd0ab2b30f"
+    },
+    "doc/log.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:48c2e1dc13c4b02fb1a8f20b78ba728300859356bc7f272445d9751ee6bcf0f1"
+    },
+    "doc/overview.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:6bdc63d3ecf0ec8bcce36511952bfa239af9ee4a242e040b9910b8d4f2f1d782"
+    },
+    "doc/plans/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:a06759135fbc1d21a5beb880b245fabe9a2a891a093764451fcb5711eec1badf"
+    },
+    "doc/runbooks/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:1cbf2356acdedc44496f23998bc19f6f6ce07352944dd32f60cc44fda10ec9e4"
+    },
+    "doc/runbooks/wiki-lint.md": {
+      "ownership": "template",
+      "sha256": "sha256:a515a4de3a3e6fd0bce48327b22bbddb7e70afe5504e2d814e1f8b963228abce"
+    },
+    "doc/sources/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:db4698b7c10ca055d55fa5ad488ab84a9fcd4944a83150d7544adcd4c3ac98a2"
+    },
+    "doc/status.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:7fbfcd6168f00ebd4a10f28664101a822d94a77142a43cffa8e06240369e570f"
+    },
+    "doc/vision/README.md": {
+      "ownership": "template",
+      "sha256": "sha256:fd036c9454ed03b4c0e5b0a60eb294dccd24d1d422c332e34f096d1b98ae9ea3"
+    },
+    "external/.gitignore": {
+      "ownership": "template",
+      "sha256": "sha256:80e641325469251385d18c5618d1b77a55b172e4673c648175e6dc8d869c794f"
+    },
+    "external/readme.md": {
+      "ownership": "scaffold",
+      "sha256": "sha256:c4e5ce907ae7605e90e5ed90eee93c275ff66e61d470f1150c63d3095562c35d"
+    }
+  },
+  "package_name": "diy_rdhx",
+  "packages": [],
+  "profile": "workspace",
+  "project_name": "diy-rdhx",
+  "schema_version": "2.0"
+}
